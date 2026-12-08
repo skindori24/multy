@@ -1,5 +1,5 @@
 # Multicurve bootstrap: curves, prices, risk and forecasts in C++
-   kddkkdkdk
+
 **Live dashboard: <https://skindori24.github.io/Multicurve-Bootstrap-Stub/>**
 (rebuilt automatically from public market data; see [Publishing](#publishing-the-dashboard) for the one-time setup)
 
